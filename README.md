@@ -11,7 +11,7 @@
 
 <img src="assets/h-projects.svg" width="100%" alt="Projects"/>
 <div align="center">
-<a href="https://github.com/VaibhavBhagat665?tab=repositories"><img src="assets/proj-kv.svg" width="49%" alt="Distributed KV Store: C++ storage engine and Raft in Go, 1.3M+ ops/sec"/></a>
+<a href="[https://github.com/VaibhavBhagat665?tab=repositories](https://github.com/VaibhavBhagat665/Distributed-In-Memory-KV-Store)"><img src="assets/proj-kv.svg" width="49%" alt="Distributed KV Store: C++ storage engine and Raft in Go, 1.3M+ ops/sec"/></a>
 <a href="https://github.com/VaibhavBhagat665?tab=repositories"><img src="assets/proj-insuremate.svg" width="49%" alt="InsureMate AI Agent: RAG over PDF/DOCX, Python, FastAPI, Docker"/></a>
 <a href="https://github.com/VaibhavBhagat665?tab=repositories"><img src="assets/proj-sentinel.svg" width="49%" alt="Sentinel: security agent that patches vulnerabilities, on PyPI"/></a>
 <a href="https://github.com/VaibhavBhagat665?tab=repositories"><img src="assets/proj-nextalk.svg" width="49%" alt="NexTalk: real-time chat with WebRTC and end-to-end encryption"/></a>
