@@ -38,6 +38,6 @@
 
 <img src="assets/h-contact.svg" width="100%" alt="Contact"/>
 
-<a href="https://github.com/VaibhavBhagat665"><img src="assets/btn-github.svg" alt="GitHub" height="44"/></a>
-<a href="https://linkedin.com/in/vaibhavbhagat5"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"/></a>
-<a href="mailto:vaibhavbhagat7461@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="44"/></a>
+<a href="https://github.com/VaibhavBhagat665"><img src="assets/icon-github.svg" alt="GitHub" height="56"/></a>
+<a href="https://linkedin.com/in/vaibhavbhagat5"><img src="assets/icon-linkedin.svg" alt="LinkedIn" height="56"/></a>
+<a href="mailto:vaibhavbhagat7461@gmail.com"><img src="assets/icon-gmail.svg" alt="Gmail" height="56"/></a>
