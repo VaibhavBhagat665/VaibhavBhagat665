@@ -5,10 +5,6 @@
 <img src="assets/h-about.svg" width="100%" alt="About"/>
 <img src="assets/about.svg" width="100%" alt="AI/ML and backend engineer, B.Tech IT at IIIT Sonepat (2024 to 2028). I build distributed systems, LLM-powered products and the APIs behind them. Open to internships."/>
 
-<img src="assets/h-experience.svg" width="100%" alt="Experience"/>
-<img src="assets/exp-bff.svg" width="100%" alt="Tech and Automation Intern, Billion Futures Foundation, Gurgaon, Dec 2025 to Nov 2026. Built an AI-powered sustainability education app (Flutter, BLoC, Supabase) with offline-first caching; designed the real-time gamification backend with Postgres RLS, triggers and REST APIs; integrated Groq (Llama 3.3 70B) and Gemini 1.5 Flash."/>
-<img src="assets/exp-wq.svg" width="100%" alt="Research Consultant (part-time), WorldQuant BRAIN, July 2026 to present. Design and backtest quantitative alpha signals."/>
-
 <img src="assets/h-projects.svg" width="100%" alt="Projects"/>
 <div align="center">
 <a href="https://github.com/VaibhavBhagat665/Distributed-In-Memory-KV-Store"><img src="assets/proj-kv.svg" width="49%" alt="Distributed KV Store: C++ storage engine and Raft in Go, 1.3M+ ops/sec"/></a>
@@ -32,6 +28,11 @@
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,react,nextjs,flutter&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, React, Next.js, Flutter"/>
 
 </div>
+
+<img src="assets/h-experience.svg" width="100%" alt="Experience"/>
+<img src="assets/exp-bff.svg" width="100%" alt="Tech and Automation Intern, Billion Futures Foundation, Gurgaon, Dec 2025 to Nov 2026. Built an AI-powered sustainability education app (Flutter, BLoC, Supabase) with offline-first caching; designed the real-time gamification backend with Postgres RLS, triggers and REST APIs; integrated Groq (Llama 3.3 70B) and Gemini 1.5 Flash."/>
+<img src="assets/exp-wq.svg" width="100%" alt="Research Consultant (part-time), WorldQuant BRAIN, July 2026 to present. Design and backtest quantitative alpha signals."/>
+
 
 <img src="assets/h-achievements.svg" width="100%" alt="Achievements"/>
 <img src="assets/achievements.svg" width="100%" alt="LeetCode Guardian (top 1% globally), Codeforces Expert, AtCoder 3 Kyu (top 4.28%), CodeChef 4-star. Flipkart GRiD 8.0 National Pre-Finalist. 1st place IIIT Sonepat Annual Coding Competition 2025. Certificates: Deep Learning Specialization (Coursera), Data Science OCI Professional (Oracle), GenAI Applications Development (Coursera)."/>
