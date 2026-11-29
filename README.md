@@ -1,75 +1,106 @@
-<table border="0" width="100%">
-  <tr>
-    <td width="60%" valign="middle">
-      <div align="center">
-        <p> </p>
-        <p> </p>
-        <img src="https://readme-typing-svg.demolab.com?font=VT323&size=60&pause=100000&color=00FF00&center=true&vCenter=true&width=800&lines=Vaibhav+Bhagat" alt="Vaibhav Bhagat" />
-        <h3 style="color: #ffffff; margin-top: -5px;">AI/ML Enthusiast</h3>
-      </div>
-      <br/>
-      <h3><samp>root@vaibhav:~$ whoami</samp></h3>
-      <code>> B.Tech IT (2028) @ IIIT Sonepat</code><br/>
-      <code>> Passionate about AI/ML (Transformers & RAG)</code><br/>
-      <code>> Building AI Models and Full-Stack Apps</code>
-    </td>
-    <p></p>
-    <p></p>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHI5eWk5eGJ4eW9neXF4eGZ5aGR5eGZ5eGR5eGZ5eGR5eGZ5eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/L8K62iTDkzGX6/giphy.gif" width="90%" alt="coding gif"/>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="assets/banner.svg" alt="Vaibhav Bhagat | Full-Stack, Backend, AI/ML" width="100%"/>
+</div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<h3 align="center">Tech Stack</h3>
+<img src="assets/h-profile.svg" width="100%" alt="Player profile"/>
+
+<img src="assets/stats.svg" width="100%" alt="Skill levels: Backend, Full-Stack, AI/ML, Algorithms, Quant"/>
+
+B.Tech IT student at **IIIT Sonepat (2024 to 2028)** who builds distributed systems, AI-powered apps and quantitative trading signals. Gold-tier Research Consultant at **WorldQuant BRAIN**, ranked Guardian on LeetCode (top 1% globally) and Expert on Codeforces.
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/h-experience.svg" width="100%" alt="Experience"/>
+
+### WorldQuant BRAIN: Research Consultant (Gold Tier)
+`July 2026 to Present` | Part-Time, Remote
+
+- Earned Research Consultant status (Gold tier) through the **International Quant Championship (IQC)**, unlocking expanded datasets and advanced simulation tools on the BRAIN platform.
+- Design and backtest quantitative alpha signals across price-volume, fundamental and options datasets, using self-correlation and neutralization checks to test robustness.
+
+### Billion Futures Foundation: Tech and Automation Intern
+`Dec 2025 to Nov 2026` | Gurgaon, Haryana
+
+- Built a mobile app end to end: an **AI-powered sustainability education platform** for Indian youth (10 learning modules, quizzes, eco-journal, leaderboards) using **Flutter, BLoC and Supabase** with offline-first caching.
+- Engineered a real-time **gamification engine** (points, levels, leaderboards) with custom Postgres RLS policies, triggers, REST APIs, Dio and Go Router, enforcing per-user data isolation and verifiable environmental tracking.
+- Integrated **Groq (Llama 3.3 70B)** for a contextual chatbot, personalized lessons and carbon scoring, and **Gemini 1.5 Flash** for recyclable classification (Snap & Solve) and AI photo verification of tree plantings.
+- Drove lessons, quizzes and the chatbot prompt from JSON/Markdown assets so curriculum updates need no code changes.
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/h-projects.svg" width="100%" alt="Projects"/>
+
+| Project | Stack | What it does |
+|:--|:--|:--|
+| **[Distributed KV Store](https://github.com/VaibhavBhagat665?tab=repositories)** | `C++` `Go` `Raft` `Consistent Hashing` | Custom C++ storage engine (hash table, LRU/LFU eviction, TTL) with per-shard locking: **1.3M+ ops/sec** single-threaded and up to **3.9x** throughput over a global-mutex baseline. Raft built from scratch in Go on a 5-node cluster with WAL/snapshots, sub-second leader failover and zero data loss under `kill -9` testing. |
+| **[NexTalk](https://github.com/VaibhavBhagat665?tab=repositories)** | `Next.js` `TypeScript` `Socket.io` `Prisma` `Supabase` | Real-time communication platform with direct messages, server channels and WebRTC voice and video calls, backed by a custom Socket server and optional end-to-end encryption. |
+| **[Sentinel](https://github.com/VaibhavBhagat665?tab=repositories)** | `Python` `Llama 3` `Groq` `Semgrep` | Autonomous security agent that detects and auto-patches code vulnerabilities across languages, with a neuro-symbolic loop (Bandit + Semgrep) that validates AI patches before deployment. Published on **PyPI**. |
+| **[InsureMate AI Agent](https://github.com/VaibhavBhagat665?tab=repositories)** | `Python` `FastAPI` `Sentence Transformers` `Docker` | RAG document-intelligence agent that parses PDF/DOCX into queryable knowledge bases, with hybrid semantic + keyword search and parallel multi-LLM inference (Groq, OpenRouter). Answers batches of questions in **under 30 seconds**. |
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/h-inventory.svg" width="100%" alt="Inventory: tech stack"/>
 
 <div align="center">
-  
-  <p><b>Languages</b></p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,ts,js,html,css,dart&theme=dark" height="45"/>
-  <br/><br/>
 
-  <p><b>Artificial Intelligence & ML</b></p>
-  <img src="https://cdn.simpleicons.org/numpy/013243" height="40" alt="NumPy" style="margin: 5px"/>
-  <img src="https://cdn.simpleicons.org/pandas/150458" height="40" alt="Pandas" style="margin: 5px"/>
-  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="40" alt="Scikit-learn" style="margin: 5px"/>
-  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" height="40" alt="TensorFlow" style="margin: 5px"/>
-  <img src="https://cdn.simpleicons.org/keras/D00000" height="40" alt="Keras" style="margin: 5px"/>
-  <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" height="40" alt="PyTorch" style="margin: 5px"/>
-  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="40" alt="Streamlit" style="margin: 5px"/>
-  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="40" alt="LangChain" style="margin: 5px"/>
-  <br/><br/>
+**LANGUAGES**
 
-  <p><b>Full Stack Web</b></p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,firebase,vite&theme=dark" height="45"/>
-  <img src="https://skillicons.dev/icons?i=nextjs,tailwind&theme=dark" height="45"/>
-  <br/><br/>
+<img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,ts,go,dart&theme=dark" alt="Languages"/>
 
-  <p><b>Cloud & DevOps</b></p>
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,docker,gcp&theme=dark" height="45"/>
+**FRAMEWORKS & WEB**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flutter,tailwind&theme=dark" alt="Frameworks"/>
+
+**AI & ML**
+
+<img src="assets/ai-slots.svg" width="100%" alt="LLMs, RAG, LangChain, NLP, Deep Learning, QML"/>
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="ML libraries"/>
+
+**CLOUD, DATA & DEVOPS**
+
+<img src="https://skillicons.dev/icons?i=docker,gcp,firebase,supabase,postgres,git,github,vercel&theme=dark" alt="Cloud and DevOps"/>
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<h3 align="center">GitHub Analytics</h3>
+<img src="assets/h-achievements.svg" width="100%" alt="Achievements"/>
+
+```text
+[x] LEETCODE          Guardian ................. top 1% globally
+[x] CODEFORCES        Expert
+[x] ATCODER           3 Kyu .................... top 4.28% globally
+[x] CODECHEF          4-Star
+[x] FLIPKART GRiD 8.0 National Pre-Finalist .... Round 3 of 150,000+ students
+[x] CODING CHAMPION   1st Place ................ IIIT Sonepat Annual Contest (2025)
+[x] WORLDQUANT IQC    Research Consultant ...... Gold Tier
+```
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/h-certs.svg" width="100%" alt="Certifications"/>
+
+- **Deep Learning Specialization** (Coursera): RNN, NLP, Speech Recognition, Transformers, LSTM
+- **Data Science OCI Professional** (Oracle): Oracle Cloud Infrastructure, Data Science, MLOps
+- **GenAI Applications Development** (Coursera): Prompt Engineering, LLMs, RAG, LangChain
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/h-contact.svg" width="100%" alt="Contact"/>
 
 <div align="center">
-  <img src="https://github-readme-stats-three-smoky-66.vercel.app/api?username=VaibhavBhagat665&show_icons=true&theme=react&hide_title=true&hide_rank=true&hide_border=true&bg_color=00000000" width="48%"/>
-  <img src="https://github-readme-stats-three-smoky-66.vercel.app/api/top-langs/?username=VaibhavBhagat665&layout=compact&theme=react&hide_border=true&bg_color=00000000" width="48%"/>
+
+<a href="https://linkedin.com/in/vaibhavbhagat5"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="56"/></a>
+&nbsp;
+<a href="mailto:vaibhavbhagat7461@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="56"/></a>
+&nbsp;
+<a href="https://github.com/VaibhavBhagat665"><img src="assets/btn-github.svg" alt="GitHub" height="56"/></a>
+
+<br/><br/>
+
+<img src="assets/footer.svg" width="100%" alt=""/>
+
 </div>
-
----
-
-<h3 align="center">Connect With Me</h3>
-<p align="center">
-  <a href="https://linkedin.com/in/vaibhavbhagat5" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="35"/>
-  </a>
-  &nbsp;
-  <a href="mailto:vaibhavbhagat7461@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35"/>
-  </a>
-</p>
