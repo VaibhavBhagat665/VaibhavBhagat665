@@ -1,106 +1,133 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Vaibhav Bhagat | Full-Stack, Backend, AI/ML" width="100%"/>
-</div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=26&duration=3000&pause=1200&color=00FF41&center=true&vCenter=true&width=900&height=70&lines=VAIBHAV+BHAGAT;FULL-STACK+%7C+BACKEND+%7C+AI%2FML;QUANT+RESEARCHER+%40+WORLDQUANT" alt="Vaibhav Bhagat" />
 
-<img src="assets/h-profile.svg" width="100%" alt="Player profile"/>
+<br/>
 
-<img src="assets/stats.svg" width="100%" alt="Skill levels: Backend, Full-Stack, AI/ML, Algorithms, Quant"/>
+![PLAYER](https://img.shields.io/badge/PLAYER-1-00FF41?style=for-the-badge&labelColor=000000)
+![CLASS](https://img.shields.io/badge/CLASS-SOFTWARE_DEVELOPER-FFD700?style=for-the-badge&labelColor=000000)
+![GUILD](https://img.shields.io/badge/GUILD-IIIT_SONEPAT-FF3131?style=for-the-badge&labelColor=000000)
+![RANK](https://img.shields.io/badge/WORLDQUANT-GOLD_TIER-00E5FF?style=for-the-badge&labelColor=000000)
 
-B.Tech IT student at **IIIT Sonepat (2024 to 2028)** who builds distributed systems, AI-powered apps and quantitative trading signals. Gold-tier Research Consultant at **WorldQuant BRAIN**, ranked Guardian on LeetCode (top 1% globally) and Expert on Codeforces.
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-<img src="assets/h-experience.svg" width="100%" alt="Experience"/>
-
-### WorldQuant BRAIN: Research Consultant (Gold Tier)
-`July 2026 to Present` | Part-Time, Remote
-
-- Earned Research Consultant status (Gold tier) through the **International Quant Championship (IQC)**, unlocking expanded datasets and advanced simulation tools on the BRAIN platform.
-- Design and backtest quantitative alpha signals across price-volume, fundamental and options datasets, using self-correlation and neutralization checks to test robustness.
-
-### Billion Futures Foundation: Tech and Automation Intern
-`Dec 2025 to Nov 2026` | Gurgaon, Haryana
-
-- Built a mobile app end to end: an **AI-powered sustainability education platform** for Indian youth (10 learning modules, quizzes, eco-journal, leaderboards) using **Flutter, BLoC and Supabase** with offline-first caching.
-- Engineered a real-time **gamification engine** (points, levels, leaderboards) with custom Postgres RLS policies, triggers, REST APIs, Dio and Go Router, enforcing per-user data isolation and verifiable environmental tracking.
-- Integrated **Groq (Llama 3.3 70B)** for a contextual chatbot, personalized lessons and carbon scoring, and **Gemini 1.5 Flash** for recyclable classification (Snap & Solve) and AI photo verification of tree plantings.
-- Drove lessons, quizzes and the chatbot prompt from JSON/Markdown assets so curriculum updates need no code changes.
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-<img src="assets/h-projects.svg" width="100%" alt="Projects"/>
-
-| Project | Stack | What it does |
-|:--|:--|:--|
-| **[Distributed KV Store](https://github.com/VaibhavBhagat665?tab=repositories)** | `C++` `Go` `Raft` `Consistent Hashing` | Custom C++ storage engine (hash table, LRU/LFU eviction, TTL) with per-shard locking: **1.3M+ ops/sec** single-threaded and up to **3.9x** throughput over a global-mutex baseline. Raft built from scratch in Go on a 5-node cluster with WAL/snapshots, sub-second leader failover and zero data loss under `kill -9` testing. |
-| **[NexTalk](https://github.com/VaibhavBhagat665?tab=repositories)** | `Next.js` `TypeScript` `Socket.io` `Prisma` `Supabase` | Real-time communication platform with direct messages, server channels and WebRTC voice and video calls, backed by a custom Socket server and optional end-to-end encryption. |
-| **[Sentinel](https://github.com/VaibhavBhagat665?tab=repositories)** | `Python` `Llama 3` `Groq` `Semgrep` | Autonomous security agent that detects and auto-patches code vulnerabilities across languages, with a neuro-symbolic loop (Bandit + Semgrep) that validates AI patches before deployment. Published on **PyPI**. |
-| **[InsureMate AI Agent](https://github.com/VaibhavBhagat665?tab=repositories)** | `Python` `FastAPI` `Sentence Transformers` `Docker` | RAG document-intelligence agent that parses PDF/DOCX into queryable knowledge bases, with hybrid semantic + keyword search and parallel multi-LLM inference (Groq, OpenRouter). Answers batches of questions in **under 30 seconds**. |
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-<img src="assets/h-inventory.svg" width="100%" alt="Inventory: tech stack"/>
-
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,ts,go,dart&theme=dark" alt="Languages"/>
-
-**FRAMEWORKS & WEB**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flutter,tailwind&theme=dark" alt="Frameworks"/>
-
-**AI & ML**
-
-<img src="assets/ai-slots.svg" width="100%" alt="LLMs, RAG, LangChain, NLP, Deep Learning, QML"/>
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="ML libraries"/>
-
-**CLOUD, DATA & DEVOPS**
-
-<img src="https://skillicons.dev/icons?i=docker,gcp,firebase,supabase,postgres,git,github,vercel&theme=dark" alt="Cloud and DevOps"/>
+<h3><samp>▶ PRESS START ◀</samp></h3>
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
-<img src="assets/h-achievements.svg" width="100%" alt="Achievements"/>
+## 👾 PLAYER SELECT
 
 ```text
-[x] LEETCODE          Guardian ................. top 1% globally
-[x] CODEFORCES        Expert
-[x] ATCODER           3 Kyu .................... top 4.28% globally
-[x] CODECHEF          4-Star
-[x] FLIPKART GRiD 8.0 National Pre-Finalist .... Round 3 of 150,000+ students
-[x] CODING CHAMPION   1st Place ................ IIIT Sonepat Annual Contest (2025)
-[x] WORLDQUANT IQC    Research Consultant ...... Gold Tier
+╔════════════════════════════════════════════════════╗
+║  PLAYER 1  : VAIBHAV BHAGAT                        ║
+║  CLASS     : Software Developer                    ║
+║  GUILD     : IIIT Sonepat · B.Tech IT (2024-2028)  ║
+║  MAIN QUEST: Full-Stack · Backend · AI/ML          ║
+║  SIDE QUEST: Quant Alpha Research (WorldQuant)     ║
+╠════════════════════════════════════════════════════╣
+║  BACKEND     ██████████████████░░  LV.MAX-ISH      ║
+║  FULL-STACK  █████████████████░░░  LV.HIGH         ║
+║  AI / ML     ████████████████░░░░  LV.HIGH         ║
+║  ALGORITHMS  ███████████████████░  LV.BOSS-SLAYER  ║
+║  COFFEE      ████████████████████  OVERFLOW        ║
+╚════════════════════════════════════════════════════╝
 ```
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+> `root@vaibhav:~$ whoami` → builds distributed systems, AI-powered apps, and quant trading signals. Currently grinding for the next internship level-up. 🎮
 
-<img src="assets/h-certs.svg" width="100%" alt="Certifications"/>
+---
 
-- **Deep Learning Specialization** (Coursera): RNN, NLP, Speech Recognition, Transformers, LSTM
-- **Data Science OCI Professional** (Oracle): Oracle Cloud Infrastructure, Data Science, MLOps
-- **GenAI Applications Development** (Coursera): Prompt Engineering, LLMs, RAG, LangChain
+## 🗺️ QUEST LOG (Experience)
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+### ⚔️ WorldQuant BRAIN: Research Consultant (Gold Tier)
+`July 2026 – Present` · Part-Time · Remote
+- 🏅 Earned Research Consultant status (Gold tier) via the **International Quant Championship (IQC)**, unlocking expanded datasets and advanced simulation tools.
+- 📈 Design and backtest alpha signals across price-volume, fundamental, and options datasets, using self-correlation and neutralization checks to test robustness.
 
-<img src="assets/h-contact.svg" width="100%" alt="Contact"/>
+### 🌱 Billion Futures Foundation: Tech & Automation Intern
+`Dec 2025 – Nov 2026` · Gurgaon
+- 📱 Built an **AI-powered sustainability education app** end to end for Indian youth (10 modules, quizzes, eco-journal, leaderboards) with **Flutter, BLoC, Supabase** and offline-first caching.
+- 🎯 Engineered a real-time **gamification engine** (points, levels, leaderboards) with custom Postgres RLS policies, triggers, REST APIs, Dio, and Go Router for per-user data isolation.
+- 🤖 Integrated **Groq (Llama 3.3 70B)** for a contextual chatbot, personalized lessons, and carbon scoring, plus **Gemini 1.5 Flash** for recyclable classification (Snap & Solve) and AI photo verification of tree plantings.
+- 🧩 Drove lessons, quizzes, and chatbot prompts from JSON/Markdown assets, so curriculum updates need zero code changes.
+
+---
+
+## 🕹️ BOSS FIGHTS (Projects)
+
+| 🎮 Level | 🛠️ Loadout | 💥 Special Moves |
+|:--|:--|:--|
+| **[Distributed KV Store](https://github.com/VaibhavBhagat665?tab=repositories)** | `C++` `Go` `Raft` `Consistent Hashing` | Custom C++ storage engine (hash table, LRU/LFU eviction, TTL) with per-shard locking: **1.3M+ ops/sec** single-threaded, up to **3.9x** over a global-mutex baseline. Raft built from scratch in Go on a 5-node cluster with WAL/snapshots, sub-second leader failover, zero data loss under `kill -9` testing. |
+| **[NexTalk](https://github.com/VaibhavBhagat665?tab=repositories)** | `Next.js` `TypeScript` `Socket.io` `Prisma` `Supabase` | Real-time communication platform: DMs, server channels, WebRTC voice and video calls, custom Socket server, optional end-to-end encryption. |
+| **[Sentinel](https://github.com/VaibhavBhagat665?tab=repositories)** | `Python` `Llama 3` `Groq` `Semgrep` | Autonomous security agent that detects and auto-patches vulnerabilities across languages, with a neuro-symbolic loop (Bandit + Semgrep) validating AI patches before deploy. Published on **PyPI**. |
+| **[InsureMate AI Agent](https://github.com/VaibhavBhagat665?tab=repositories)** | `Python` `FastAPI` `Sentence Transformers` `Docker` | RAG document-intelligence agent: parses PDF/DOCX into knowledge bases, hybrid semantic + keyword search, parallel multi-LLM inference (Groq, OpenRouter), answers batches in **under 30 seconds**. |
+
+---
+
+## 🎒 INVENTORY (Tech Stack)
 
 <div align="center">
 
-<a href="https://linkedin.com/in/vaibhavbhagat5"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="56"/></a>
-&nbsp;
-<a href="mailto:vaibhavbhagat7461@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="56"/></a>
-&nbsp;
-<a href="https://github.com/VaibhavBhagat665"><img src="assets/btn-github.svg" alt="GitHub" height="56"/></a>
+**⚔️ Weapons (Languages)**
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,ts,go,dart&theme=dark" />
 
-<img src="assets/footer.svg" width="100%" alt=""/>
+**🛡️ Armor (Frameworks & Web)**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flutter,tailwind&theme=dark" />
+
+**🔮 Magic (AI & ML)**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+
+![LLMs](https://img.shields.io/badge/LLMs-00FF41?style=flat-square&labelColor=000000)
+![RAG](https://img.shields.io/badge/RAG-00FF41?style=flat-square&labelColor=000000)
+![LangChain](https://img.shields.io/badge/LangChain-00FF41?style=flat-square&labelColor=000000)
+![NLP](https://img.shields.io/badge/NLP-00FF41?style=flat-square&labelColor=000000)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-00FF41?style=flat-square&labelColor=000000)
+![QML](https://img.shields.io/badge/QML-00FF41?style=flat-square&labelColor=000000)
+
+**🏰 Base Camp (Cloud, Data & DevOps)**
+
+<img src="https://skillicons.dev/icons?i=docker,gcp,firebase,supabase,postgres,git,github,vercel&theme=dark" />
+
+</div>
+
+---
+
+## 🏆 ACHIEVEMENTS UNLOCKED
+
+```text
+[✔] LEETCODE      : GUARDIAN ................ Top 1% globally
+[✔] CODEFORCES    : EXPERT
+[✔] ATCODER       : 3 KYU ................... Top 4.28% globally
+[✔] CODECHEF      : 4-STAR
+[✔] FLIPKART GRiD 8.0 : NATIONAL PRE-FINALIST . Round 3 of 150,000+ students
+[✔] CODING CHAMPION   : 1ST PLACE ........... IIIT Sonepat Annual Contest (2025)
+[✔] WORLDQUANT IQC    : RESEARCH CONSULTANT ... Gold Tier
+[ ] ICPC NATIONALS    : IN PROGRESS...
+```
+
+---
+
+## ⚡ POWER-UPS (Certifications)
+
+- 🧠 **Deep Learning Specialization**: Coursera (RNN, NLP, Speech Recognition, Transformers, LSTM)
+- ☁️ **Data Science OCI Professional**: Oracle (OCI, Data Science, MLOps)
+- 🤖 **GenAI Applications Development**: Coursera (Prompt Engineering, LLMs, RAG, LangChain)
+
+---
+
+## 📡 MULTIPLAYER MODE (Let's Connect)
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vaibhavbhagat5)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhavbhagat7461@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/VaibhavBhagat665)
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=1500&color=FFD700&center=true&vCenter=true&width=700&height=40&lines=INSERT+COIN+TO+CONTINUE...;PLAYER+2+WANTED%3A+LET'S+BUILD+SOMETHING" alt="Insert coin" />
 
 </div>
