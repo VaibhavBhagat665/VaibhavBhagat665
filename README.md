@@ -28,6 +28,6 @@
 <a href="#"><img src="assets/h-achievements.svg" width="100%" alt="Achievements"/></a>
 <a href="#"><img src="assets/achievements.svg" width="100%" alt="LeetCode Guardian (top 1% globally), Codeforces Expert, AtCoder 3 Kyu (top 4.28%), CodeChef 4-star. Flipkart GRiD 8.0 National Pre-Finalist. 1st place IIIT Sonepat Annual Coding Competition 2025. Certificates: Deep Learning Specialization (Coursera), Data Science OCI Professional (Oracle), GenAI Applications Development (Coursera)."/></a>
 <a href="#"><img src="assets/h-contact.svg" width="100%" alt="Contact"/></a>
-<a href="https://github.com/VaibhavBhagat665"><img src="assets/icon-github.svg" alt="GitHub" height="56"/></a>
+<!-- <a href="https://github.com/VaibhavBhagat665"><img src="assets/icon-github.svg" alt="GitHub" height="56"/></a> -->
 <a href="https://linkedin.com/in/vaibhavbhagat5"><img src="assets/icon-linkedin.svg" alt="LinkedIn" height="56"/></a>
 <a href="mailto:vaibhavbhagat7461@gmail.com"><img src="assets/icon-gmail.svg" alt="Gmail" height="56"/></a>
